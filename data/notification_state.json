@@ -1,12 +1,12 @@
 {
-  "digest": "e1f25802830dd3752eec1ac50fd977116988e70976ddfa560d86d1e891e48b99",
+  "digest": "268a5548723a57bffd29fa3f937c2d825d28ed7e847b539e38fef4ba35d48bdb",
   "week": "2026-46",
   "report": {
-    "generated_at": "2026-11-11T01:32:26.512621+00:00",
+    "generated_at": "2026-11-30T22:38:15.976711+00:00",
     "timezone": "Europe/Lisbon",
     "version": "2.0",
-    "source_commit": "08fbd281510f521b2d936f61d3c876f72cc7c9ea",
-    "mode": "weekly",
+    "source_commit": "ad5138fb2490d06570637eeeb37efcd546d32531",
+    "mode": "daily",
     "note": "Research only; no trading. Fair values require validated inputs. Alphabet SEC filings monitored; valuation blocked until validated.",
     "positions": [
       {
@@ -54,9 +54,9 @@
         "owned": false,
         "quantity": null,
         "quote": {
-          "price": 288.15,
+          "price": 295.16,
           "currency": "USD",
-          "as_of": "2026-11-09T14:30:00+00:00",
+          "as_of": "2026-11-30T14:30:00+00:00",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=5d&interval=1d",
           "type": "delayed_or_last_close"
         },
@@ -73,9 +73,9 @@
         "owned": false,
         "quantity": null,
         "quote": {
-          "price": 471.09,
+          "price": 462.05,
           "currency": "USD",
-          "as_of": "2026-11-09T14:30:00+00:00",
+          "as_of": "2026-11-30T14:30:00+00:00",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPGI?range=5d&interval=1d",
           "type": "delayed_or_last_close"
         },
@@ -92,9 +92,9 @@
         "owned": false,
         "quantity": null,
         "quote": {
-          "price": 422.16,
+          "price": 428.75,
           "currency": "USD",
-          "as_of": "2026-11-09T14:30:00+00:00",
+          "as_of": "2026-11-30T14:30:00+00:00",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/V?range=5d&interval=1d",
           "type": "delayed_or_last_close"
         },
@@ -111,9 +111,9 @@
         "owned": false,
         "quantity": null,
         "quote": {
-          "price": 234.4,
+          "price": 225.35,
           "currency": "EUR",
-          "as_of": "2026-11-09T08:00:00+00:00",
+          "as_of": "2026-11-30T08:00:00+00:00",
           "source": "https://query1.finance.yahoo.com/v8/finance/chart/SU.PA?range=5d&interval=1d",
           "type": "delayed_or_last_close"
         },
@@ -141,7 +141,7 @@
     "alphabet": {
       "ticker": "GOOGL",
       "currency": "USD",
-      "generated_at": "2026-11-11T01:32:26.792522+00:00",
+      "generated_at": "2026-11-30T22:38:16.107380+00:00",
       "verified": false,
       "valuation_ready": false,
       "signal": "NO_SIGNAL",
@@ -379,7 +379,7 @@
           "unit": "shares"
         },
         "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-        "retrieved_at": "2026-11-11T01:32:26.788601+00:00",
+        "retrieved_at": "2026-11-30T22:38:16.100821+00:00",
         "verified": false,
         "balance_sheet": {
           "cash": {
