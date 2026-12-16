@@ -1198,5 +1198,107 @@
         "fair_value": null
       }
     ]
+  },
+  {
+    "generated_at": "2026-12-16T22:44:16.374478+00:00",
+    "status": "VALIDATION_PENDING",
+    "positions": [
+      {
+        "symbol": "VWCE",
+        "quote": null,
+        "assessment": {
+          "label": "DADOS INSUFICIENTES",
+          "discount_pct": null
+        },
+        "fair_value": null
+      },
+      {
+        "symbol": "EM_SMALL_CAP_UNVERIFIED",
+        "quote": null,
+        "assessment": {
+          "label": "DADOS INSUFICIENTES",
+          "discount_pct": null
+        },
+        "fair_value": null
+      },
+      {
+        "symbol": "SEMICONDUCTORS_UNVERIFIED",
+        "quote": null,
+        "assessment": {
+          "label": "DADOS INSUFICIENTES",
+          "discount_pct": null
+        },
+        "fair_value": null
+      },
+      {
+        "symbol": "GOOGL",
+        "quote": {
+          "price": 266.0,
+          "currency": "USD",
+          "as_of": "2026-12-16T14:30:00+00:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=5d&interval=1d",
+          "type": "delayed_or_last_close"
+        },
+        "assessment": {
+          "label": "SEM FAIR VALUE VERIFICADO",
+          "discount_pct": null
+        },
+        "fair_value": null
+      },
+      {
+        "symbol": "SPGI",
+        "quote": {
+          "price": 448.22,
+          "currency": "USD",
+          "as_of": "2026-12-16T14:30:00+00:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPGI?range=5d&interval=1d",
+          "type": "delayed_or_last_close"
+        },
+        "assessment": {
+          "label": "SEM FAIR VALUE VERIFICADO",
+          "discount_pct": null
+        },
+        "fair_value": null
+      },
+      {
+        "symbol": "V",
+        "quote": {
+          "price": 418.96,
+          "currency": "USD",
+          "as_of": "2026-12-16T14:30:00+00:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/V?range=5d&interval=1d",
+          "type": "delayed_or_last_close"
+        },
+        "assessment": {
+          "label": "SEM FAIR VALUE VERIFICADO",
+          "discount_pct": null
+        },
+        "fair_value": null
+      },
+      {
+        "symbol": "SU.PA",
+        "quote": {
+          "price": 221.1,
+          "currency": "EUR",
+          "as_of": "2026-12-16T08:00:00+00:00",
+          "source": "https://query1.finance.yahoo.com/v8/finance/chart/SU.PA?range=5d&interval=1d",
+          "type": "delayed_or_last_close"
+        },
+        "assessment": {
+          "label": "SEM FAIR VALUE VERIFICADO",
+          "discount_pct": null
+        },
+        "fair_value": null
+      },
+      {
+        "symbol": "ROG.SW",
+        "quote": null,
+        "assessment": {
+          "label": "DADOS INSUFICIENTES",
+          "discount_pct": null
+        },
+        "fair_value": null
+      }
+    ]
   }
 ]
