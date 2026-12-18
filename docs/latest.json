@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T22:44:16.374478+00:00",
+  "generated_at": "2026-12-18T22:59:49.319687+00:00",
   "timezone": "Europe/Lisbon",
   "version": "2.0",
-  "source_commit": "011efcd4c2dbddddc238c9f8f0f617fe606c62b5",
+  "source_commit": "58efab8e601323283bbb762c6dbc37116049e986",
   "mode": "daily",
   "note": "Research only; no trading. Fair values require validated inputs. Alphabet SEC filings monitored; valuation blocked until validated.",
   "positions": [
@@ -51,9 +51,9 @@
       "owned": false,
       "quantity": null,
       "quote": {
-        "price": 266.0,
+        "price": 282.49,
         "currency": "USD",
-        "as_of": "2026-12-16T14:30:00+00:00",
+        "as_of": "2026-12-18T14:30:00+00:00",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?range=5d&interval=1d",
         "type": "delayed_or_last_close"
       },
@@ -70,9 +70,9 @@
       "owned": false,
       "quantity": null,
       "quote": {
-        "price": 448.22,
+        "price": 461.33,
         "currency": "USD",
-        "as_of": "2026-12-16T14:30:00+00:00",
+        "as_of": "2026-12-18T14:30:00+00:00",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/SPGI?range=5d&interval=1d",
         "type": "delayed_or_last_close"
       },
@@ -89,9 +89,9 @@
       "owned": false,
       "quantity": null,
       "quote": {
-        "price": 418.96,
+        "price": 428.21,
         "currency": "USD",
-        "as_of": "2026-12-16T14:30:00+00:00",
+        "as_of": "2026-12-18T14:30:00+00:00",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/V?range=5d&interval=1d",
         "type": "delayed_or_last_close"
       },
@@ -108,9 +108,9 @@
       "owned": false,
       "quantity": null,
       "quote": {
-        "price": 221.1,
+        "price": 230.8,
         "currency": "EUR",
-        "as_of": "2026-12-16T08:00:00+00:00",
+        "as_of": "2026-12-18T08:00:00+00:00",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/SU.PA?range=5d&interval=1d",
         "type": "delayed_or_last_close"
       },
@@ -138,7 +138,7 @@
   "alphabet": {
     "ticker": "GOOGL",
     "currency": "USD",
-    "generated_at": "2026-12-16T22:44:16.773154+00:00",
+    "generated_at": "2026-12-18T22:59:49.803818+00:00",
     "verified": false,
     "valuation_ready": false,
     "signal": "NO_SIGNAL",
@@ -376,7 +376,7 @@
         "unit": "shares"
       },
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-      "retrieved_at": "2026-12-16T22:44:16.767465+00:00",
+      "retrieved_at": "2026-12-18T22:59:49.798587+00:00",
       "verified": false,
       "balance_sheet": {
         "cash": {

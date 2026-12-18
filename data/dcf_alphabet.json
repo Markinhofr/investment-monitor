@@ -1,7 +1,7 @@
 {
   "ticker": "GOOGL",
   "currency": "USD",
-  "generated_at": "2026-12-16T22:44:16.773154+00:00",
+  "generated_at": "2026-12-18T22:59:49.803818+00:00",
   "verified": false,
   "valuation_ready": false,
   "signal": "NO_SIGNAL",
@@ -236,7 +236,7 @@
       "unit": "shares"
     },
     "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-    "retrieved_at": "2026-12-16T22:44:16.767465+00:00",
+    "retrieved_at": "2026-12-18T22:59:49.798587+00:00",
     "verified": false,
     "balance_sheet": {
       "cash": {
