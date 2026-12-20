@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T22:59:49.319687+00:00",
+  "generated_at": "2026-12-20T22:41:10.134863+00:00",
   "timezone": "Europe/Lisbon",
   "version": "2.0",
-  "source_commit": "58efab8e601323283bbb762c6dbc37116049e986",
+  "source_commit": "9bd0a7c1043e408446242334f31333b10e474d46",
   "mode": "daily",
   "note": "Research only; no trading. Fair values require validated inputs. Alphabet SEC filings monitored; valuation blocked until validated.",
   "positions": [
@@ -138,7 +138,7 @@
   "alphabet": {
     "ticker": "GOOGL",
     "currency": "USD",
-    "generated_at": "2026-12-18T22:59:49.803818+00:00",
+    "generated_at": "2026-12-20T22:41:10.326483+00:00",
     "verified": false,
     "valuation_ready": false,
     "signal": "NO_SIGNAL",
@@ -376,7 +376,7 @@
         "unit": "shares"
       },
       "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
-      "retrieved_at": "2026-12-18T22:59:49.798587+00:00",
+      "retrieved_at": "2026-12-20T22:41:10.321600+00:00",
       "verified": false,
       "balance_sheet": {
         "cash": {
